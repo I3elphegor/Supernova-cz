@@ -1,0 +1,1 @@
+Rozsáhle přizpůsobitelná domovská obrazovka s gesty, složkami, widgety a informační stránkou.
