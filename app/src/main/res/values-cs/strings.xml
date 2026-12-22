@@ -97,8 +97,10 @@
         <item quantity="other">Možná bude potřeba znovu nastavit %1$d widgetů.</item>
     </plurals>
     <plurals name="backup_left_out">
-        <item quantity="one">Vynechána %1$d položka, pro kterou Supernova nemá místo.</item>
-        <item quantity="other">Vynecháno %1$d položek, pro které Supernova nemá místo.</item>
+        <item quantity="one">Vynechána %1$d položka, pro kterou Super Launcher nemá místo.</item>
+        <item quantity="few">Vynechány %1$d položky, pro které Super Launcher nemá místo.</item>
+        <item quantity="many">Vynecháno %1$d položky, pro které Super Launcher nemá místo.</item>
+        <item quantity="other">Vynecháno %1$d položek, pro které Super Launcher nemá místo.</item>
     </plurals>
     <string name="backup_export_failed">Export se nezdařil: %1$s</string>
     <string name="backup_import_failed">Import se nezdařil: %1$s</string>
@@ -437,7 +439,22 @@
     <string name="accent_green">Zelená</string>
     <string name="accent_teal">Modrozelená</string>
     <string name="accent_cyan">Azurová</string>
-    <string name="folder_desc">Složka: %1$s</string>
+    <!-- Co čtečka obrazovky oznámí u ikony složky: její název a potom slovo složka. -->
+    <string name="folder_named_desc">%1$s, složka</string>
+    <!-- Co čtečka obrazovky oznámí u ikony aplikace s odznakem oznámení: její název a počet oznámení. -->
+    <plurals name="icon_notifications_desc">
+        <item quantity="one">%1$s, %2$d oznámení</item>
+        <item quantity="few">%1$s, %2$d oznámení</item>
+        <item quantity="many">%1$s, %2$d oznámení</item>
+        <item quantity="other">%1$s, %2$d oznámení</item>
+    </plurals>
+    <!-- Co čtečka obrazovky oznámí u ikony složky s odznakem oznámení: její název, slovo složka a počet oznámení jejích aplikací. -->
+    <plurals name="folder_notifications_desc">
+        <item quantity="one">%1$s, složka, %2$d oznámení</item>
+        <item quantity="few">%1$s, složka, %2$d oznámení</item>
+        <item quantity="many">%1$s, složka, %2$d oznámení</item>
+        <item quantity="other">%1$s, složka, %2$d oznámení</item>
+    </plurals>
     <string name="page_desc">Stránka %1$d z %2$d</string>
     <!-- Oznámení čtečky obrazovky při návratu na plochu. -->
     <string name="home_page_pane_title">Domovská obrazovka, stránka %1$d z %2$d</string>
