@@ -26,17 +26,18 @@ class AppLanguageTest {
         assertEquals(shipped.sorted(), AppLanguage.LANGUAGES.map { it.tag }.sorted())
     }
 
-    @Test
+@Test
     fun `a tag finds its own language first, then one of the same language`() {
-        assertEquals(1, AppLanguage.indexOf("en-US"))
-        assertEquals(1, AppLanguage.indexOf("en-GB"))
-        assertEquals(6, AppLanguage.indexOf("pt-BR"))
-        assertEquals(6, AppLanguage.indexOf("pt-PT"))
-        assertEquals(7, AppLanguage.indexOf("tr-TR"))
-        assertEquals(8, AppLanguage.indexOf("el-GR"))
-        assertEquals(10, AppLanguage.indexOf("ja-JP"))
-        assertEquals(11, AppLanguage.indexOf("zh-cn"))
-        assertEquals(0, AppLanguage.indexOf("de-AT"))
+        assertEquals(2, AppLanguage.indexOf("en-US"))
+        assertEquals(2, AppLanguage.indexOf("en-GB"))
+        assertEquals(7, AppLanguage.indexOf("pt-BR"))
+        assertEquals(7, AppLanguage.indexOf("pt-PT"))
+        assertEquals(8, AppLanguage.indexOf("tr-TR"))
+        assertEquals(9, AppLanguage.indexOf("el-GR"))
+        assertEquals(11, AppLanguage.indexOf("ja-JP"))
+        assertEquals(12, AppLanguage.indexOf("zh-cn"))
+        assertEquals(1, AppLanguage.indexOf("de-AT"))
+        assertEquals(0, AppLanguage.indexOf("cs-CZ"))
     }
 
     @Test
