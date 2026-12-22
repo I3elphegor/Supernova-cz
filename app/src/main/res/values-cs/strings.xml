@@ -50,7 +50,9 @@
     <string name="home_action_settings">Nastavení</string>
     <plurals name="widget_count">
         <item quantity="one">%1$d widget</item>
-        <item quantity="other">%1$d widgety</item>
+        <item quantity="few">%1$d widgety</item>
+        <item quantity="many">%1$d widgetu</item>
+        <item quantity="other">%1$d widgetů</item>
     </plurals>
     <string name="no_room_on_page">Na této stránce není místo</string>
     <string name="no_room_anywhere">Na žádné stránce není místo</string>
@@ -71,23 +73,33 @@
     <!-- Tyto čtyři věty následují po sobě v jedné zprávě, proto je každá samostatnou větou. -->
     <plurals name="backup_imported_count">
         <item quantity="one">Obnovena %1$d položka.</item>
+        <item quantity="few">Obnoveny %1$d položky.</item>
+        <item quantity="many">Obnoveno %1$d položky.</item>
         <item quantity="other">Obnoveno %1$d položek.</item>
     </plurals>
     <!-- Nahrazuje backup_imported_count v potvrzovacím dialogu před obnovením. -->
     <plurals name="backup_preview_count">
         <item quantity="one">Obnoví se %1$d položka.</item>
+        <item quantity="few">Obnoví se %1$d položky.</item>
+        <item quantity="many">Obnoví se %1$d položky.</item>
         <item quantity="other">Obnoví se %1$d položek.</item>
     </plurals>
     <plurals name="backup_dropped_apps">
         <item quantity="one">Vynechána %1$d chybějící aplikace.</item>
+        <item quantity="few">Vynechány %1$d chybějící aplikace.</item>
+        <item quantity="many">Vynecháno %1$d chybějící aplikace.</item>
         <item quantity="other">Vynecháno %1$d chybějících aplikací.</item>
     </plurals>
     <plurals name="backup_widgets_rebind">
-        <item quantity="one">Widget %1$d může vyžadovat nové nastavení.</item>
-        <item quantity="other">%1$d widgetů může vyžadovat nové nastavení.</item>
+        <item quantity="one">Možná bude potřeba znovu nastavit %1$d widget.</item>
+        <item quantity="few">Možná bude potřeba znovu nastavit %1$d widgety.</item>
+        <item quantity="many">Možná bude potřeba znovu nastavit %1$d widgetu.</item>
+        <item quantity="other">Možná bude potřeba znovu nastavit %1$d widgetů.</item>
     </plurals>
     <plurals name="backup_left_out">
         <item quantity="one">Vynechána %1$d položka, pro kterou Super Launcher nemá místo.</item>
+        <item quantity="few">Vynechány %1$d položky, pro které Super Launcher nemá místo.</item>
+        <item quantity="many">Vynecháno %1$d položky, pro které Super Launcher nemá místo.</item>
         <item quantity="other">Vynecháno %1$d položek, pro které Super Launcher nemá místo.</item>
     </plurals>
     <string name="backup_export_failed">Export se nezdařil: %1$s</string>
@@ -155,14 +167,20 @@
     <string name="reset_hidden_labels_confirm">Znovu se zobrazí popisky všech aplikací, složek a zástupců, u kterých jste je skryli. Názvy, ikony a akce přejetím zůstanou.</string>
     <plurals name="custom_icon_apps">
         <item quantity="one">%d aplikace</item>
+        <item quantity="few">%d aplikace</item>
+        <item quantity="many">%d aplikace</item>
         <item quantity="other">%d aplikací</item>
     </plurals>
     <plurals name="custom_icon_folders">
         <item quantity="one">%d složka</item>
+        <item quantity="few">%d složky</item>
+        <item quantity="many">%d složky</item>
         <item quantity="other">%d složek</item>
     </plurals>
     <plurals name="custom_icon_shortcuts">
         <item quantity="one">%d zástupce</item>
+        <item quantity="few">%d zástupci</item>
+        <item quantity="many">%d zástupce</item>
         <item quantity="other">%d zástupců</item>
     </plurals>
     <string name="gestures">Gesta</string>
@@ -244,15 +262,21 @@
     <string name="move">Přesunout</string>
     <plurals name="move_to_drawer_summary">
         <item quantity="one">„%1$s“ · %2$d aplikace</item>
+        <item quantity="few">„%1$s“ · %2$d aplikace</item>
+        <item quantity="many">„%1$s“ · %2$d aplikace</item>
         <item quantity="other">„%1$s“ · %2$d aplikací</item>
     </plurals>
     <plurals name="move_to_drawer_stays">
         <item quantity="one">%d zástupce nelze přesunout do nabídky aplikací, proto zůstane na ploše.</item>
+        <item quantity="few">%d zástupce nelze přesunout do nabídky aplikací, proto zůstanou na ploše.</item>
+        <item quantity="many">%d zástupce nelze přesunout do nabídky aplikací, proto zůstane na ploše.</item>
         <item quantity="other">%d zástupců nelze přesunout do nabídky aplikací, proto zůstanou na ploše.</item>
     </plurals>
     <string name="moved_to_drawer">Přesunuto do nabídky aplikací</string>
     <plurals name="moved_to_drawer_left_behind">
         <item quantity="one">Přesunuto do nabídky aplikací. %d zástupce zůstal na ploše</item>
+        <item quantity="few">Přesunuto do nabídky aplikací. %d zástupci zůstali na ploše</item>
+        <item quantity="many">Přesunuto do nabídky aplikací. Na ploše zůstalo %d zástupce</item>
         <item quantity="other">Přesunuto do nabídky aplikací. %d zástupců zůstalo na ploše</item>
     </plurals>
     <!-- Přepínač: ořízne ikonu do jejího tvaru. -->
@@ -421,12 +445,14 @@
     <plurals name="icon_notifications_desc">
         <item quantity="one">%1$s, %2$d oznámení</item>
         <item quantity="few">%1$s, %2$d oznámení</item>
+        <item quantity="many">%1$s, %2$d oznámení</item>
         <item quantity="other">%1$s, %2$d oznámení</item>
     </plurals>
     <!-- Co čtečka obrazovky oznámí u ikony složky s odznakem oznámení: její název, slovo složka a počet oznámení jejích aplikací. -->
     <plurals name="folder_notifications_desc">
         <item quantity="one">%1$s, složka, %2$d oznámení</item>
         <item quantity="few">%1$s, složka, %2$d oznámení</item>
+        <item quantity="many">%1$s, složka, %2$d oznámení</item>
         <item quantity="other">%1$s, složka, %2$d oznámení</item>
     </plurals>
     <string name="page_desc">Stránka %1$d z %2$d</string>
@@ -552,14 +578,20 @@
     <!-- Stránka Skupiny zásuvky: její seznam, vlastní stránka skupiny a panel Nová karta / Nová složka. -->
     <plurals name="group_apps_count">
         <item quantity="one">%d aplikace</item>
+        <item quantity="few">%d aplikace</item>
+        <item quantity="many">%d aplikace</item>
         <item quantity="other">%d aplikací</item>
     </plurals>
     <plurals name="group_folders_count">
         <item quantity="one">%d složka</item>
+        <item quantity="few">%d složky</item>
+        <item quantity="many">%d složky</item>
         <item quantity="other">%d složek</item>
     </plurals>
     <plurals name="group_tabs_count">
         <item quantity="one">%d karta</item>
+        <item quantity="few">%d karty</item>
+        <item quantity="many">%d karty</item>
         <item quantity="other">%d karet</item>
     </plurals>
     <string name="move_up">Posunout nahoru</string>
@@ -641,10 +673,14 @@
     <string name="crash_log_none">Nebyly zaznamenány žádné pády</string>
     <plurals name="crash_log_count">
         <item quantity="one">Zaznamenán %1$d pád</item>
+        <item quantity="few">Zaznamenány %1$d pády</item>
+        <item quantity="many">Zaznamenáno %1$d pádu</item>
         <item quantity="other">Zaznamenáno %1$d pádů</item>
     </plurals>
     <plurals name="crash_log_message">
         <item quantity="one">Je zaznamenán %1$d pád. Sdílejte protokol s vývojářem a potom ho vymažte, aby příští hlášení obsahovalo jen nové pády.</item>
+        <item quantity="few">Jsou zaznamenány %1$d pády. Sdílejte protokol s vývojářem a potom ho vymažte, aby příští hlášení obsahovalo jen nové pády.</item>
+        <item quantity="many">Je zaznamenáno %1$d pádu. Sdílejte protokol s vývojářem a potom ho vymažte, aby příští hlášení obsahovalo jen nové pády.</item>
         <item quantity="other">Je zaznamenáno %1$d pádů. Sdílejte protokol s vývojářem a potom ho vymažte, aby příští hlášení obsahovalo jen nové pády.</item>
     </plurals>
     <string name="crash_log_recovered_message">Žádné pády nejsou zaznamenány, ale protokol obsahuje problémy, ze kterých se aplikace zotavila. Pokud něco nefunguje, sdílejte ho s vývojářem a potom ho vymažte.</string>
@@ -864,6 +900,8 @@
     <string name="labs_export_icons_failed">Ikony se nepodařilo exportovat: %1$s</string>
     <plurals name="labs_icons_exported">
         <item quantity="one">Exportována %d ikona</item>
+        <item quantity="few">Exportovány %d ikony</item>
+        <item quantity="many">Exportováno %d ikony</item>
         <item quantity="other">Exportováno %d ikon</item>
     </plurals>
     <string name="labs_clear_icon_cache">Vymazat mezipaměť ikon</string>
@@ -1136,6 +1174,8 @@
     <string name="card_summary_fills">Widget · Celá obrazovka</string>
     <plurals name="card_items_summary">
         <item quantity="one">%d aplikace nebo zástupce</item>
+        <item quantity="few">%d aplikace nebo zástupci</item>
+        <item quantity="many">%d aplikace nebo zástupce</item>
         <item quantity="other">%d aplikací a zástupců</item>
     </plurals>
     <string name="card_frame">Pozadí karty</string>
@@ -1253,6 +1293,8 @@
     <string name="edit_shape_default">Výchozí (tvar launcheru)</string>
     <plurals name="save_changes">
         <item quantity="one">Uložit %d změnu</item>
+        <item quantity="few">Uložit %d změny</item>
+        <item quantity="many">Uložit %d změny</item>
         <item quantity="other">Uložit %d změn</item>
     </plurals>
     <!-- Režim úprav domovské obrazovky -->
@@ -1267,6 +1309,8 @@
     <string name="activities_row_subtitle">Libovolná aktivita aplikace</string>
     <plurals name="shortcut_count">
         <item quantity="one">%d zástupce</item>
+        <item quantity="few">%d zástupci</item>
+        <item quantity="many">%d zástupce</item>
         <item quantity="other">%d zástupců</item>
     </plurals>
     <!-- Přidat na domovský povrch (fáze 1) -->
@@ -1276,6 +1320,8 @@
     <!-- Pod aplikací ve výběru aktivit: kolik jejích aktivit nabízí. -->
     <plurals name="activity_count">
         <item quantity="one">%d aktivita</item>
+        <item quantity="few">%d aktivity</item>
+        <item quantity="many">%d aktivity</item>
         <item quantity="other">%d aktivit</item>
     </plurals>
     <string name="launch_failed">Tuto položku se nepodařilo spustit</string>
